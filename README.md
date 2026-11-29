@@ -1,5 +1,7 @@
 **mike-calya** is an archive of  Michael Glünz's 2017 personal website, presenting a German-language profile, book reviews, photography, music, digital culture, travel writing, and archival texts. The public entry point is `index.html`, with the German site organized under `de/`.
 
+The files archived here have been deleted from or replaced on the server on Sunday, November 29, 2026
+
 ### Stack
 
 - **Languages:** HTML, CSS, JavaScript, and PHP
