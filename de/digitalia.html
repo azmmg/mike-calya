@@ -1,0 +1,120 @@
+﻿
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<title>mike's leben in digitalien</title>
+	<meta charset="utf-8"/>
+	<meta name="description" content="Living the Wired Life: Mike in Digitalien" />
+	<meta name="keywords" content="digital life, digitalia, cyber, cyberspace, Michael Gl&uuml;nz, Michael, Mike, Gl&uuml;nz, Gluenz" />
+	<!-- Mobile viewport optimisation -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link href="css/complete.css" rel="stylesheet" type="text/css" />
+	<!--[if lte IE 7]>
+	<link href="css/iehacks.css" rel="stylesheet" type="text/css" />
+	<![endif]-->
+	<!--[if lt IE 9]>
+	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+	<style type="text/css">
+	  header  {border-top-left-radius: 15px 15px;border-top-right-radius: 15px 15px;}
+	  /*aside p {line-height:1em;}*/
+	  aside p.last {margin-bottom:14px}
+	</style>
+	<script src="js/jquery.js"></script>
+</head>
+<body>
+<ul class="ym-skiplinks">
+	<li><a class="ym-skip" href="#nav">Skip to navigation (Press Enter)</a></li>
+	<li><a class="ym-skip" href="#main">Skip to main content (Press Enter)</a></li>
+</ul>
+<div class="ym-wrapper">
+	<div class="ym-wbox">
+		<header>
+			<h1>mike in digitalien</h1>
+		</header>
+		<nav id="nav">
+			<div class="ym-hlist" >
+				<ul>
+					<li><a href="index.html">index</a></li>
+					<li><a href="profil.html">profil</a></li>
+					<li><a href="buecher.html">b&uuml;cher</a></li>
+					<li><a href="foto.html">foto</a></li>
+					<li class="active"><a href="#">digitalia</a></li>
+					<li><a href="musik.html">musik</a></li>
+
+				</ul>
+			</div>
+		</nav>
+		<div id="main">
+			<div class="ym-column linearize-level-1">
+				<div class="ym-col1"><h2>Wie heissen die Kandidatinnen und Kandidaten der Schweizer Nationalratswahlen 2019 mit Vornamen?</h2>
+<p>Am kommenden Sonntag, 20.10.2019, wird der Schweizer Nationalrat neu gewählt. Gemäss Angaben des Bundesamts für Statistik haben 4'667 Personen ihre Kandidatur angemeldet. Die vollständige Liste kann von der Website des BfS im Format JSON heruntergeladen werden <a href="https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/eidg-wahlen-2019/download-dateien.assetdetail.9386465.html">https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/eidg-wahlen-2019/download-dateien.assetdetail.9386465.html</a></p>
+<p>Diese Liste lässt sich in vielerlei Hinsicht statistisch auswerten. Mich hat zum Beispiel interessiert, wie denn die Kandidatinnen und Kandidaten zum Vornamen heissen und welche Vornamen besonders häufig vertreten sind.</p>
+<p>Um die JSON-Datei in eine Tabelle umzuwandeln, mit der ich weiterarbeiten kann, habe ich ein kleines Skript geschrieben, das die JSON-Daten liest und in Form einer HTMLTabelle im Webbrowser anzeigt, von wo aus es sich durch Copy-Paste in eine Google-Tabelle übertragen lässt.</p>
+<p>Wenn die Tabelle angelegt ist, wird im zweiten Schritt aus den Spalten 'vorname' und 'geschlecht' eine Pivot-Tabelle erstellt, bei der 'vorname' die Zeilen und 'geschlecht' die Spalten bilden und als Wert die Anzahl (COUNTA) von 'vorname' dient.</p>
+<p>Es zeigt sich, dass in der ursprünglichen Tabelle in einigen wenigen Zeilen der Vorname fehlt, so dass bei der Gesamtsumme nicht 4667, sonder 4663 herauskommt; das ist aber kein Problem. Wir arbeiten mit den Zeilen weiter, die normal gezählt werden.</p>
+<p>Erster Befund: Es kandidieren 2785 Männer und 1878 Frauen. Das Verhältnis ist grob 3 zu 2.</p>
+<p>Zweiter Befund: 63% (1011) der Vornamen kommen nur einmal auf der Liste der Kandidierenden vor, 37% (602) mehrmals. Ein besonderer Fall liegt bei 'Andrea' vor, diesen Namen tragen 28 Frauen und 5 Männer, ansonsten lassen sich klar Männer- und Frauennamen unterscheiden.</p>
+<p>Die Anzahl verschiedener Namen beträgt insgesamt 1613, wobei zwei Namen genau dann als verschieden gelten, wenn sich ihre Schreibweise in mindestens einem Zeichen unterscheidet, also gelten zum Beispiel 'André' und 'Andre' als zwei verschiedene Namen. Doppelnamen wie 'Andrea Ursula' werden als ein eigener Name gezählt, ebenso Namen mit Klammer, z.B. 'Andreas (Andy)'.</p>
+<p>Die 1613 Namen verteilen sich auf 4663 Kandidatinnen und Kandidaten, das bedeutet, dass im Druchschnitt drei (2.9) Personen auf ein und den selben Namen hören. Ziehen wir von der Grundgesamtheit die Anzahl der Personen ab, die einen einmaligen Namen tragen, bleiben 3652 Personen übrig, die sich den Namen mit jemanden teilen; im Durchschnitt haben in dieser Gruppe 3.6 Personen den selben Vornamen.</p>
+<p>Die statistische Verteilung der Vornamen erinnert stark an eine Pareto-Verteilung (wenige haben viel, viele haben wenig), doch kann man nicht von einer 80:20-Verteilung (80% der Personen würden 20% der Namen tragen) sprechen; tatsächlich verteilen sich etwas über 40% der Namen auf 80% der Träger.</p>
+<p>Doch welches sind nun die häufigsten Vornamen? Bei den Männern sind es in absteigender Reihenfolge:</p>
+<ul>
+<li>Thomas (2)</li>
+<li>Daniel (1)</li>
+<li>Martin (8)</li>
+<li>Christian (4)</li>
+<li>Andreas (7)</li>
+<li>Peter (20)</li>
+<li>Michael (3)</li>
+<li>Markus (11)</li>
+<li>Stefan (5)</li>
+<li>David (9)</li>
+</ul>
+<p>Und bei den Frauen:</p>
+<ul>
+<li>Andrea (3)</li>
+<li>Barbara (7)</li>
+<li>Karin (8)</li>
+<li>Sandra (1)</li>
+<li>Nicole (4)</li>
+<li>Ursula (-)</li>
+<li>Laura (-)</li>
+<li>Anna (-)</li>
+<li>Christine (-)</li>
+<li>Claudia (5)</li>
+</ul>
+<p>Da das Geburtsjahr der Kandidatinnen und Kandidaten im Durchschnitt bei 1977 liegt, habe ich die hier aufgeführten Top-10 Listen mit den von BfS veröffentlichten To-20-Listen der beliebtesten Vornamen des Jahrgangs 1978 verglichen. Die Zahl in KLammer hinter dem Namen gibt an, auf welchem Platz der 1978er Top-20 sich der jeweilige Name befindet. Man darf angesichts der guten Übereinstimmung, zumindest bei den Männern, sagen: Was Vornamen angeht, repräsentieren die Kandidaten die Bevölkerung ziemlich getreu.</p>
+				</div>
+				<aside class="ym-col3">
+        <h5>Mike im Netz</h5>
+        <ul style="margin-bottom:12px">
+        <li><a href="https://instagram.com/michael.gluenz/" title="Instagram von Michael Gl&uuml;nz"><strong>Instagram</strong></a></li>
+        <li><a href="http://twitter.com/mfzh" title="Twitter von Michael Gl&uuml;nz"><strong>Twitter</strong></a></li>
+        <li><a href="http://paper.li/mfzh" title="T&auml;gliche Twitter-Zusammenfassungen"><strong>Daily on Twitter</strong></a></li>
+        <li><a href="http://www.xing.com/hp/Michael_Gluenz/" title="Xing-Profil von Michael Gl&uuml;nz"><strong>Xing</strong></a></li>
+        <li><a href="http://www.facebook.com/people/Michael-Glunz/841345710" title="Facebook-Profil von Michael Gl&uuml;nz"><strong>Facebook</strong></a></li>
+        <li><a href="http://pinterest.com/mfzh/" title="Michael Gl&uuml;nz auf Pinterest"><strong>Pinterest</strong></a></li>
+        </ul>
+	<a class="twitter-timeline"  href="https://twitter.com/mfzh/favorites" data-widget-id="247567387908505600">Favorite Tweets by @mfzh</a>
+	<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+        <h5>Mike's Blogs</h5>
+        <ul style="margin-top:6px">
+        <li><a href="http://mfzhblog.wordpress.com" title="Mfzh-Blog"><strong>mfzhblog (Wordpress)</strong></a></li>
+        <li><a href="http://20100110.tumblr.com/" title="Textualia-digitalia-Blog von Michael Gl&uuml;nz"><strong>textualia digitalia</strong></a></li>
+        <li><a href="http://mfzh.tumblr.com/" title="Tumblr-Blog von Michael Gl&uuml;nz"><strong>mfzh's tumblelog</strong></a></li>
+        </ul>
+
+				</aside>
+			</div>
+		</div>
+		<footer>
+			<p>&copy; MG 2019 &ndash; Last update 2019-10-16 10:33:41 &ndash; Layout based on <a href="http://www.yaml.de">YAML</a></p>
+		</footer>
+	</div>
+</div>
+<!-- full skip link functionality in webkit browsers -->
+<script src="js/yaml-focusfix.js"></script>
+</body>
+</html>

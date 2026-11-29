@@ -1,0 +1,3 @@
+<p>Rehberin bir &#351;ehir i&ccedil;in ne kadar l&uuml;zumlu bir &#351;ey oldu&#287;unun izah&#305;n&#305; fazla g&ouml;r&uuml;r&uuml;m. Belediye, Posta, Adliye, N&uuml;fus ve Maliye memurlar&#305;n&#305;n, polislerin, &#351;of&ouml;rlerin; &#351;ehirde umumun hizmetine &ccedil;al&#305;&#351;an anonim &#351;irketlerin h&uuml;lasa &#351;ehirle i&#351;i ve alakas&#305; olan b&uuml;t&uuml;n yerli ve yabanc&#305;lar&#305;n bir rehbere ihtiya&ccedil;lar&#305; s&ouml;z g&ouml;t&uuml;rmez hakikatlerdendir.</p>
+<p>Osman Nuri Ergin</p>
+<!-- http://www.obarsiv.com/dokumantasyon/planlar/topograf_haritacilar.html -->

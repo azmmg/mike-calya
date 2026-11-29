@@ -1,0 +1,2 @@
+<p>Je vous pr&eacute;sente  une double s&eacute;rie  de merveilleuses histoires. Elles se pass&egrave;rent au temps jadis : on ne connaissait alors ni la vapeur, ni l'&eacute;lectricit&eacute;, ni le t&eacute;l&eacute;phone, ni l'automobile; mais des g&eacute;ants peuplaient encore les f&ocirc;rets, des magiciens composaient savamment des philtres irr&eacute;sistibles, et le f&eacute;es, aujourd'hui proscrites, ne d&eacute;daignaient point de se montrer au simple p&ecirc;cheur comme aux filles des rois.
+</p>
